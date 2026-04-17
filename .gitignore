@@ -15,8 +15,6 @@ yarn-error.log*
 pnpm-debug.log*
 
 # Environment variables (keep example files)
-.env
-.env.*
 !.env.example
 
 # TypeScript incremental build info
@@ -26,7 +24,6 @@ pnpm-debug.log*
 .eslintcache
 
 # IDE / editor settings
-.vscode/
 .idea/
 .fleet/
 
@@ -62,3 +59,4 @@ Thumbs.db
 !/public/media/avatars/300-11.png
 !/public/media/avatars/300-20.png
 
+config.bat

@@ -4,9 +4,9 @@
   "version": "9.4.4",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "dev:server": "tsx watch server/index.ts",
-    "build": "tsc && vite build",
+    "dev": "node init && vite",
+    "dev:server": "node init && tsx watch server/index.ts",
+    "build": "node init && tsc && vite build",
     "lint": "eslint src --fix",
     "format": "prettier --write .",
     "preview": "vite preview",
